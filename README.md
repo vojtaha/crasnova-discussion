@@ -1,4 +1,11 @@
 # CRASNOVA | Discussion paper 0.1
+## Latest experiment / Nejnovější experiment: 0.2 (30 December 2026)
+
+- [Benefit integration and administrative sensitivity / Integrace dávek a správní úspory](experiment-v02/README.md)
+- [Python model, parameters and results / Python model, parametry a výsledky](experiment-v02/)
+
+The original 0.1 calculation below is retained for comparison. / Původní výpočet 0.1 níže zůstává pro srovnání.
+
 
 **Choose your language / Vyberte jazyk**
 
