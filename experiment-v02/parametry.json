@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "years": 10,
+    "population": 1000,
+    "workers": 500,
+    "hours": 160,
+    "net_wage": 30000,
+    "payroll_receipts": 18000,
+    "benefit": 12000,
+    "other_spending": 90000000,
+    "wage_spend": 0.85,
+    "benefit_spend": 0.95,
+    "ubi_spend": 0.9,
+    "domestic_share": 0.8,
+    "marginal_indirect_tax": 0.12,
+    "automation_rate": 0.03,
+    "offset_new_jobs": 0.3,
+    "demand_jobs_elasticity": 0.3,
+    "tech_cost_share": 0.35,
+    "incremental_margin": 0.25,
+    "profit_tax": 0.2,
+    "dividend_share": 0.4,
+    "ubi_target": 5000,
+    "base_revenue": 323109620,
+    "base_expenditure": 340057532.5
+  },
+  "population_CZ_2025": 10915800,
+  "resident_pensioners_end_2025": 2829884,
+  "assumed_pension_overlap_cap_month": 5000,
+  "reference_year10": {
+    "A": {
+      "balance": -48157859.28224558,
+      "unemployed": 99.66413119348306,
+      "domestic_turnover": 180909463.20165014,
+      "technology_dividend": 0
+    },
+    "B": {
+      "balance": -37468413.36086494,
+      "unemployed": 0,
+      "domestic_turnover": 168211810.2746545,
+      "technology_dividend": 0
+    },
+    "C_aditivni": {
+      "balance": -78672345.18911976,
+      "unemployed": 69.86245371834997,
+      "domestic_turnover": 228143418.2646841,
+      "technology_dividend": 11010541.571740357
+    }
+  }
+}
