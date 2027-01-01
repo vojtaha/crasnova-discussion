@@ -1,0 +1,16 @@
+{
+  "title": "CRASNOVA_GitHub_diskuse",
+  "language": "cs",
+  "kind": "Příspěvek",
+  "assets": "",
+  "sources": "",
+  "revision": 2,
+  "order": [
+    "model.py",
+    "vysledky.csv",
+    "grafy/01_transformace.png",
+    "grafy/02_prijem_a_citlivost.png",
+    "grafy/03_rezervy_a_majetek.png",
+    "grafy/04_pracovni_doba_a_kapacita.png"
+  ]
+}
